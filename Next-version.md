@@ -5,4 +5,4 @@
 * animated layer implementation
 * order of drawned layer must be implemented as a z attribute
 * for orthogonal useful function must be divide in toRender(x) and to Render(y)
-* think about framebuffer
+* think about spritebatch
