@@ -4,5 +4,5 @@
 * Isometric must be tested
 * animated layer implementation
 * order of drawned layer must be implemented as a z attribute
-* for orthogonal useful function must be divide in toRender(x) and to Render(y)
+* for orthogonal useful function must be divided in toRender(x) and to Render(y)
 * think about spritebatch
